@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="utf-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="3508" height="4961" viewBox="0 0 3508 4961">
+  <defs>
+    <linearGradient id="g1" x1="0" x2="1">
+      <stop offset="0" stop-color="#7fd3c7"/>
+      <stop offset="1" stop-color="#4aa0d6"/>
+    </linearGradient>
+    <style>
+      .title { font-family: "Microsoft YaHei", "PingFang SC", sans-serif; font-size:160px; font-weight:700; fill:#fff; }
+      .subtitle { font-family: "Microsoft YaHei", sans-serif; font-size:64px; fill:#fff; }
+      .heading { font-family: "Microsoft YaHei", sans-serif; font-size:56px; fill:#0b4b51; font-weight:700; }
+      .text { font-family: "Microsoft YaHei", sans-serif; font-size:46px; fill:#083542; }
+      .small { font-family: "Microsoft YaHei", sans-serif; font-size:40px; fill:#083542; }
+      .note { font-family: "Microsoft YaHei", sans-serif; font-size:36px; fill:#0b4b51; }
+      .box-label { font-family: "Microsoft YaHei", sans-serif; font-size:48px; fill:#fff; font-weight:700; }
+    </style>
+  </defs>
+
+  <!-- Background -->
+  <rect width="100%" height="100%" fill="url(#g1)"/>
+
+  <!-- Top banner -->
+  <g transform="translate(140,120)">
+    <rect x="0" y="0" rx="36" ry="36" width="3228" height="420" fill="#ffffff" opacity="0.12"/>
+    <text x="80" y="120" class="title">认识 1000</text>
+    <text x="80" y="210" class="subtitle">核心要点 · 图解示例 · 小练习（答案见单页）</text>
+    <!-- child name -->
+    <text x="2650" y="150" class="small" text-anchor="end">张桐语 三（4）班</text>
+  </g>
+
+  <!-- Left content panel -->
+  <g transform="translate(140,620)">
+    <rect x="0" y="0" width="2060" height="3800" rx="30" ry="30" fill="#ffffff" opacity="0.95"/>
+    <text x="60" y="100" class="heading">核心知识点</text>
+
+    <!-- bullet points -->
+    <text x="80" y="190" class="text">• 能读、写 0—1000（含 1000）。</text>
+    <text x="80" y="260" class="text">• 理解位值：百、十、个（千位仅 1000 出现）。</text>
+    <text x="80" y="330" class="text">• 会用分解式表示数：例 457 = 4×100 + 5×10 + 7。</text>
+    <text x="80" y="400" class="text">• 能比较大小并按顺序排列。</text>
+    <text x="80" y="470" class="text">• 能学会到十/百的估算，判断数量大致范围。</text>
+
+    <!-- place-value visual -->
+    <g transform="translate(80,560)">
+      <text x="0" y="0" class="heading">位值图示</text>
+      <g transform="translate(0,40)">
+        <rect x="0" y="30" width="420" height="180" rx="20" fill="#4aa0d6"/>
+        <text x="210" y="135" class="box-label" text-anchor="middle">百 位</text>
+        <rect x="460" y="30" width="320" height="180" rx="20" fill="#7fd3c7"/>
+        <text x="620" y="135" class="box-label" text-anchor="middle">十 位</text>
+        <rect x="820" y="30" width="280" height="180" rx="20" fill="#2f9fbf"/>
+        <text x="980" y="135" class="box-label" text-anchor="middle">个 位</text>
+
+        <!-- example number blocks -->
+        <g transform="translate(0,250)">
+          <text x="0" y="0" class="small">示例：738 =</text>
+          <rect x="220" y="-70" width="260" height="140" rx="12" fill="#ffefc2"/>
+          <text x="350" y="10" class="heading" fill="#7d5b00" text-anchor="middle">7×100</text>
+
+          <rect x="520" y="-70" width="220" height="140" rx="12" fill="#eef7ff"/>
+          <text x="630" y="10" class="heading" fill="#0b4b51" text-anchor="middle">3×10</text>
+
+          <rect x="760" y="-70" width="200" height="140" rx="12" fill="#fff4f7"/>
+          <text x="860" y="10" class="heading" fill="#7d2f3f" text-anchor="middle">8×1</text>
+        </g>
+      </g>
+    </g>
+
+    <!-- Examples -->
+    <g transform="translate(80,1200)">
+      <text x="0" y="0" class="heading">例题（动手想一想）</text>
+      <text x="0" y="80" class="text">1) 写出 824 的“几百几十几”形式。</text>
+      <text x="0" y="150" class="text">2) 哪个数大？ 406 还是 460？（想一想按哪个位比较）</text>
+      <text x="0" y="220" class="text">3) 一个数减去 300 等于 219，这个数是多少？</text>
+      <text x="0" y="310" class="note">（答案见单独答案页，请先让孩子独立作答）</text>
+    </g>
+
+    <!-- Mini practice -->
+    <g transform="translate(80,1500)">
+      <text x="0" y="0" class="heading">小练习</text>
+      <text x="0" y="80" class="text">① 在 400 和 410 之间填一数：</text>
+      <text x="0" y="150" class="text">② 把下面数按从小到大排：512, 125, 215, 152</text>
+      <text x="0" y="220" class="text">③ 把 768 的十位换成 0，结果是多少？</text>
+      <text x="0" y="290" class="small">提示：鼓励孩子用画图或实物（百、十、个）来演示。</text>
+    </g>
+
+    <!-- footer note -->
+    <text x="40" y="3700" class="note">教学建议：用实物（百位块、十位棒、个位粒）让孩子“摸一摸、摆一摆”，强化位值概念。</text>
+  </g>
+
+  <!-- Right panel: rabbit + decoration -->
+  <g transform="translate(2320,820)">
+    <!-- rounded card -->
+    <rect x="0" y="0" width="1000" height="3200" rx="30" ry="30" fill="#ffffff" opacity="0.98"/>
+    <!-- rabbit illustration -->
+    <g transform="translate(180,90)">
+      <!-- ears -->
+      <ellipse cx="250" cy="120" rx="60" ry="170" fill="#fff" stroke="#ffd7e0" stroke-width="6"/>
+      <ellipse cx="430" cy="120" rx="60" ry="170" fill="#fff" stroke="#ffd7e0" stroke-width="6"/>
+      <!-- head -->
+      <circle cx="340" cy="330" r="220" fill="#fff" stroke="#ffd7e0" stroke-width="8"/>
+      <!-- cheeks -->
+      <circle cx="280" cy="360" r="28" fill="#ffd7e0"/>
+      <circle cx="400" cy="360" r="28" fill="#ffd7e0"/>
+      <!-- eyes -->
+      <circle cx="300" cy="300" r="18" fill="#083542"/>
+      <circle cx="380" cy="300" r="18" fill="#083542"/>
+      <!-- smile -->
+      <path d="M300 380 Q340 410 380 380" stroke="#7d2f3f" stroke-width="8" fill="none" stroke-linecap="round"/>
+      <!-- body card with speech -->
+      <rect x="60" y="520" rx="24" ry="24" width="820" height="430" fill="#e6fbf9"/>
+      <text x="470" y="640" text-anchor="middle" class="heading" fill="#07615a">小兔提示</text>
+      <text x="120" y="720" class="text">“把数按百/十/个分开写，能更快看出大小！”</text>
+      <text x="120" y="780" class="small">试着让小��和你一起摆一摆数字模型~</text>
+    </g>
+
+    <!-- big friendly number -->
+    <text x="320" y="2100" class="title" fill="#0b4b51">738</text>
+
+    <!-- QR placeholder (optional future link) -->
+    <rect x="320" y="2380" width="360" height="360" fill="#fff" stroke="#cfeff0"/>
+    <text x="500" y="2620" text-anchor="middle" class="small">答案见单页</text>
+  </g>
+</svg>
